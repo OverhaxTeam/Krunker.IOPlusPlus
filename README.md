@@ -28,7 +28,7 @@ Features:
 - [x] Legit Aim Settings Smooth.. etc
 - [ ] More features will be available in the future, and you are welcome to make suggestions.
 
-<h2>Userscript: <a href="[https://github.com/OverhaxTeam/Krunker.IOPlusPlus/raw/refs/heads/main/KrunkerPlusPlus.user.js]" target="_blank">CLICK HERE</a></h2>
+<h2>Userscript: <a href="https://github.com/OverhaxTeam/Krunker.IOPlusPlus/raw/refs/heads/main/KrunkerPlusPlus.user.js" target="_blank">CLICK HERE</a></h2>
 
 
 Discord: https://discord.gg/HcHBg5v
