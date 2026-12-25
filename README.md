@@ -1,2 +1,37 @@
 # Krunker.IOPlusPlus
-Best krunker.io cheat/hack
+Updated krunker.io cheat/hack for 2027 Current version v 0.1 Beta
+
+Install it using Tampermonkey or your preferred userscript extension the key to toggle the menu is INSERT
+
+Features:
+- [x] Nice Movable GUI
+- [x] Enemy Line
+- [x] Enemy Distance
+- [x] Show Skeleton
+- [x] Enemy Radar
+- [x] laser ESP
+- [x] Auto Bhop
+- [x] Box Esps 3D & 2D
+- [x] Enemy Charms
+- [x] World Charms
+- [x] Silent Aim
+- [x] Normal Aim
+- [x] Trigger bot quickscoper
+- [x] Third Person
+- [x] Afk No Kick
+- [x] Auto Reload
+- [x] Instant Reload
+- [x] Rapid Fire
+- [x] Unlimited Ammo
+- [x] No Recoil
+- [x] Fov Changer
+- [x] Legit Aim Settings Smooth.. etc
+- [ ] More features will be available in the future, and you are welcome to make suggestions.
+
+<h2>Userscript: <a href="https://github.com/OverhaxTeam/Krunker.IOPlusPlus/raw/master/KrunkerPlusPlus.user.js" target="_blank">CLICK HERE</a></h2>
+
+
+Discord: https://discord.gg/HcHBg5v
+
+# Screen Shots-
+
