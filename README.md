@@ -34,4 +34,5 @@ Features:
 Discord: https://discord.gg/HcHBg5v
 
 # Screen Shots-
+<img width="1919" height="938" alt="image" src="https://github.com/user-attachments/assets/d86d248c-ff7c-42a9-857c-0fc47cabd685" />
 
