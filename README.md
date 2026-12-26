@@ -25,6 +25,8 @@ Features:
 - [x] Unlimited Ammo
 - [x] No Recoil
 - [x] Fov Changer
+- [x] Air stuck
+- [x] Name tag wall hack
 - [x] Legit Aim Settings Smooth.. etc
 - [ ] More features will be available in the future, and you are welcome to make suggestions.
 
