@@ -24,6 +24,7 @@ Features:
 - [x] Rapid Fire
 - [x] Unlimited Ammo
 - [X] Weapon Speed Hack
+- [x] Aimbot Zoom
 - [x] No Recoil
 - [x] Fov Changer
 - [x] Air stuck
