@@ -1,5 +1,5 @@
 # Krunker.IOPlusPlus
-Updated krunker.io cheat/hack for 2027 Current version v 0.1 Beta
+Updated krunker.io cheat/hack for 2027 Current version v 0.3 Beta
 
 Install it using Tampermonkey or your preferred userscript extension the key to toggle the menu is INSERT
 
@@ -10,7 +10,7 @@ Features:
 - [x] Show Skeleton
 - [x] Enemy Radar
 - [x] laser ESP
-- [x] Auto Bhop
+- [x] Auto Bhop - Slide
 - [x] Box Esps 3D & 2D
 - [x] Enemy Charms
 - [x] World Charms
@@ -23,6 +23,7 @@ Features:
 - [x] Instant Reload
 - [x] Rapid Fire
 - [x] Unlimited Ammo
+- [X] Weapon Speed Hack
 - [x] No Recoil
 - [x] Fov Changer
 - [x] Air stuck
